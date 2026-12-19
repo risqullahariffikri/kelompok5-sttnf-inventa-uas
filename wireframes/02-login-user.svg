@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900"><rect width="1440" height="900" fill="#fff"/>
+<rect x="0" y="0" width="720" height="900" rx="0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="60" y="80" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="start">Gudang Terpadu</text>
+<text x="60" y="380" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#fff" text-anchor="start">Kelola gudang dan distribusi</text>
+<text x="60" y="424" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#fff" text-anchor="start">barang dalam satu tempat.</text>
+<rect x="860" y="200" width="420" height="460" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="890" y="260" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#1f2937" text-anchor="start">Masuk ke Sistem</text>
+<text x="890" y="286" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">Gunakan akun admin untuk melanjutkan.</text>
+<rect x="890" y="306" width="360" height="34" rx="6" fill="#eff6ff" stroke="#dbeafe" stroke-width="1.5"/>
+<text x="902" y="328" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#1e40af" text-anchor="start">Akun demo: admin / admin123</text>
+<text x="890" y="372" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#1f2937" text-anchor="start">Username</text>
+<rect x="890" y="380" width="360" height="38" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="902" y="404.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#9ca3af" text-anchor="start">admin</text>
+<text x="890" y="448" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#1f2937" text-anchor="start">Password</text>
+<rect x="890" y="456" width="360" height="38" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="902" y="480.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#9ca3af" text-anchor="start">********</text>
+<rect x="890" y="520" width="360" height="46" rx="8" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1070.0" y="548.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">Masuk</text>
+<text x="1070" y="600" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#2563eb" text-anchor="middle">Kembali ke beranda</text>
+<text x="890" y="640" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" fill="#b45309" text-anchor="start">Berhasil -&gt; Wireframe 03 Dashboard</text>
+<rect x="0" y="0" width="0" height="0" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="24" y="886" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#94a3b8" text-anchor="start">Wireframe 2 - Login User</text>
+</svg>

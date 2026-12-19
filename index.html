@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inventa | Sistem Informasi Manajemen Gudang dan Distribusi Barang</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { brand: { 50:'#eff6ff', 100:'#dbeafe', 500:'#2563eb', 600:'#1d4ed8', 700:'#1e40af', 900:'#172554' }, accent: '#f97316' },
+      fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] }
+    } } }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans text-slate-700 bg-white antialiased">
+
+<!-- ================= NAVBAR ================= -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+    <a href="#beranda" class="flex items-center gap-2.5 font-bold text-brand-700 text-lg shrink-0">
+      <img
+        src="assets/img/Logo.jpeg"
+        alt="Logo Inventa"
+        class="h-9 w-9 rounded-lg object-contain shrink-0"
+      />
+      <span class="whitespace-nowrap">Inventa</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-sm font-medium">
+      <a href="#beranda" class="hover:text-brand-600">Beranda</a>
+      <a href="#layanan" class="hover:text-brand-600">Layanan</a>
+      <a href="#video" class="hover:text-brand-600">Video</a>
+      <a href="#testimoni" class="hover:text-brand-600">Testimoni</a>
+      <a href="#kontak" class="hover:text-brand-600">Kontak</a>
+    </nav>
+    <div class="flex items-center gap-2 shrink-0">
+      <a href="login.html" class="hidden sm:inline-flex px-4 py-2 rounded-lg bg-brand-600 text-white text-sm font-semibold hover:bg-brand-700 transition">Masuk</a>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-slate-100" aria-label="Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-2 text-sm font-medium">
+    <a href="#beranda" class="block py-1">Beranda</a><a href="#layanan" class="block py-1">Layanan</a>
+    <a href="#video" class="block py-1">Video</a><a href="#testimoni" class="block py-1">Testimoni</a>
+    <a href="#kontak" class="block py-1">Kontak</a>
+    <a href="login.html" class="block py-2 text-center rounded-lg bg-brand-600 text-white">Masuk</a>
+  </div>
+</header>
+
+<main>
+<!-- ================= 1. LANDING PAGE (HERO) ================= -->
+<section id="beranda" class="bg-gradient-to-br from-brand-50 via-white to-orange-50">
+  <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      
+      <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 leading-tight">Kelola gudang dan distribusi barang <span class="text-brand-600">lebih rapi dan cepat</span></h1>
+      <p class="mt-5 text-lg text-slate-600">Catat barang masuk dan keluar, pantau stok persediaan, kelola supplier, dan lacak distribusi ke tujuan dalam satu dashboard.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="login.html" class="px-6 py-3 rounded-xl bg-brand-600 text-white font-semibold shadow-lg shadow-brand-600/30 hover:bg-brand-700 transition">Mulai Kelola Gudang</a>
+        <a href="#layanan" class="px-6 py-3 rounded-xl bg-white border border-slate-300 font-semibold hover:border-brand-500 hover:text-brand-600 transition">Lihat Layanan</a>
+      </div>
+      <dl class="mt-10 grid grid-cols-3 gap-4 max-w-md">
+        <div><dt class="text-2xl font-extrabold text-brand-700">1.200+</dt><dd class="text-xs text-slate-500">Item terdata</dd></div>
+        <div><dt class="text-2xl font-extrabold text-brand-700">98%</dt><dd class="text-xs text-slate-500">Akurasi stok</dd></div>
+        <div><dt class="text-2xl font-extrabold text-brand-700">24/7</dt><dd class="text-xs text-slate-500">Akses sistem</dd></div>
+      </dl>
+    </div>
+    <!-- Gambar ilustrasi gudang (SVG) -->
+    <div class="relative">
+      <svg viewBox="0 0 520 420" class="w-full h-auto drop-shadow-xl" role="img" aria-label="Ilustrasi gudang">
+        <rect x="10" y="30" width="500" height="360" rx="24" fill="#dbeafe"/>
+        <rect x="40" y="70" width="440" height="270" rx="12" fill="#fff"/>
+        <path d="M40 130h440M40 210h440M40 290h440" stroke="#93c5fd" stroke-width="6"/>
+        <g fill="#f97316"><rect x="62" y="86" width="56" height="44" rx="4"/><rect x="128" y="96" width="44" height="34" rx="4"/><rect x="300" y="82" width="64" height="48" rx="4"/></g>
+        <g fill="#2563eb"><rect x="190" y="90" width="52" height="40" rx="4"/><rect x="380" y="96" width="60" height="34" rx="4"/></g>
+        <g fill="#fb923c"><rect x="70" y="166" width="62" height="44" rx="4"/><rect x="250" y="172" width="48" height="38" rx="4"/><rect x="400" y="162" width="56" height="48" rx="4"/></g>
+        <g fill="#3b82f6"><rect x="150" y="170" width="76" height="40" rx="4"/><rect x="320" y="176" width="56" height="34" rx="4"/></g>
+        <g fill="#f97316"><rect x="62" y="248" width="52" height="42" rx="4"/><rect x="180" y="244" width="66" height="46" rx="4"/><rect x="340" y="252" width="50" height="38" rx="4"/></g>
+        <g fill="#1d4ed8"><rect x="124" y="254" width="48" height="36" rx="4"/><rect x="262" y="250" width="68" height="40" rx="4"/><rect x="404" y="246" width="58" height="44" rx="4"/></g>
+        <rect x="60" y="340" width="140" height="44" rx="10" fill="#1e40af"/>
+        <circle cx="90" cy="394" r="14" fill="#172554"/><circle cx="170" cy="394" r="14" fill="#172554"/>
+        <rect x="200" y="352" width="90" height="32" rx="6" fill="#f97316"/>
+      </svg>
+      <div class="absolute -bottom-4 -left-2 sm:left-4 bg-white rounded-xl shadow-lg px-4 py-3 flex items-center gap-3 border border-slate-100">
+        <span class="w-10 h-10 rounded-full bg-green-100 text-green-600 flex items-center justify-center font-bold">&#10003;</span>
+        <div><p class="text-sm font-semibold text-slate-800">Barang tiba di tujuan</p><p class="text-xs text-slate-500">DST-2026-003 &bull; Diterima</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2. PROMOSI LAYANAN (Gambar, Multimedia, Teks) ================= -->
+<section id="layanan" class="py-20">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <h2 class="text-3xl font-extrabold text-slate-900">Layanan dan Fitur Unggulan</h2>
+      <p class="mt-3 text-slate-600">Semua kebutuhan operasional gudang tersedia dalam satu sistem yang mudah digunakan.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <article class="group rounded-2xl border border-slate-200 p-6 hover:shadow-xl hover:-translate-y-1 transition">
+        <div class="w-14 h-14 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center mb-5">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+        </div>
+        <h3 class="font-bold text-lg text-slate-900">Manajemen Data Barang</h3>
+        <p class="mt-2 text-sm text-slate-600">Tambah, ubah, dan hapus data barang lengkap dengan kategori, satuan, harga, dan batas stok minimum.</p>
+      </article>
+      <article class="group rounded-2xl border border-slate-200 p-6 hover:shadow-xl hover:-translate-y-1 transition">
+        <div class="w-14 h-14 rounded-xl bg-orange-100 text-accent flex items-center justify-center mb-5">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7h13v9H3zM16 10h3l2 3v3h-5zM7 19a2 2 0 100-4 2 2 0 000 4zm10 0a2 2 0 100-4 2 2 0 000 4z"/></svg>
+        </div>
+        <h3 class="font-bold text-lg text-slate-900">Distribusi Terpantau</h3>
+        <p class="mt-2 text-sm text-slate-600">Catat pengiriman ke tujuan, kurir, dan status: diproses, dikirim, hingga diterima.</p>
+      </article>
+      <article class="group rounded-2xl border border-slate-200 p-6 hover:shadow-xl hover:-translate-y-1 transition">
+        <div class="w-14 h-14 rounded-xl bg-green-100 text-green-600 flex items-center justify-center mb-5">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17V9m4 8V5m4 12v-6M4 21h16"/></svg>
+        </div>
+        <h3 class="font-bold text-lg text-slate-900">Dashboard Statistik</h3>
+        <p class="mt-2 text-sm text-slate-600">Ringkasan stok, grafik barang masuk dan keluar, serta peringatan stok menipis secara otomatis.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Multimedia: video + teks -->
+<section id="video" class="py-20 bg-slate-50">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+    <div class="rounded-2xl overflow-hidden shadow-xl bg-slate-900 aspect-video">
+      <!-- Ganti src dengan file video Anda, mis. assets/video/promo.mp4 -->
+      <video class="w-full h-full object-cover" controls preload="none">
+        <source src="assets/img/Panduan Penggunaan Inventa 60fps.mp4" type="video/mp4">
+        Browser Anda tidak mendukung pemutar video.
+      </video>
+    </div>
+    <div>
+      <span class="text-sm font-semibold text-accent">Vidio Penggunaan</span>
+      <h2 class="mt-2 text-3xl font-extrabold text-slate-900">Lihat bagaimana sistem bekerja</h2>
+      <p class="mt-4 text-slate-600">Tonton alur singkat penggunaan: mulai dari mencatat barang masuk dari supplier, memantau stok, sampai mengirim barang ke pelanggan dan menutup distribusi.</p>
+      <ul class="mt-6 space-y-3 text-sm">
+        <li class="flex gap-3"><span class="mt-0.5 w-5 h-5 rounded-full bg-green-100 text-green-600 text-xs flex items-center justify-center shrink-0">&#10003;</span>Stok otomatis bertambah saat barang masuk dicatat.</li>
+        <li class="flex gap-3"><span class="mt-0.5 w-5 h-5 rounded-full bg-green-100 text-green-600 text-xs flex items-center justify-center shrink-0">&#10003;</span>Barang keluar ditolak jika stok tidak mencukupi.</li>
+        <li class="flex gap-3"><span class="mt-0.5 w-5 h-5 rounded-full bg-green-100 text-green-600 text-xs flex items-center justify-center shrink-0">&#10003;</span>Riwayat distribusi tersimpan dan dapat dicari kapan saja.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. CAROUSEL ================= -->
+<section id="testimoni" class="py-20">
+  <div class="max-w-4xl mx-auto px-4">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-extrabold text-slate-900">Dipercaya Pelaku Usaha</h2>
+      <p class="mt-3 text-slate-600">Cerita singkat dari pengguna sistem pergudangan kami.</p>
+    </div>
+    <div id="carousel" class="relative overflow-hidden rounded-3xl shadow-xl" aria-roledescription="carousel">
+      <div id="track" class="flex transition-transform duration-500 ease-out">
+        <div class="min-w-full bg-gradient-to-br from-brand-600 to-brand-900 text-white p-10 md:p-14">
+          <p class="text-5xl leading-none opacity-40">&ldquo;</p>
+          <p class="text-xl md:text-2xl font-medium">Stok kini selalu sinkron. Tidak ada lagi selisih antara catatan dan barang di rak.</p>
+          <p class="mt-6 font-semibold">Budi Santoso</p><p class="text-sm text-blue-200">Kepala Gudang, PT Sumber Makmur</p>
+        </div>
+        <div class="min-w-full bg-gradient-to-br from-orange-500 to-red-600 text-white p-10 md:p-14">
+          <p class="text-5xl leading-none opacity-40">&ldquo;</p>
+          <p class="text-xl md:text-2xl font-medium">Pengiriman ke toko pelanggan terpantau jelas, dari diproses hingga diterima.</p>
+          <p class="mt-6 font-semibold">Siti Rahayu</p><p class="text-sm text-orange-100">Manajer Logistik, CV Karya Mandiri</p>
+        </div>
+        <div class="min-w-full bg-gradient-to-br from-emerald-500 to-teal-700 text-white p-10 md:p-14">
+          <p class="text-5xl leading-none opacity-40">&ldquo;</p>
+          <p class="text-xl md:text-2xl font-medium">Peringatan stok menipis membantu kami memesan ulang sebelum barang habis.</p>
+          <p class="mt-6 font-semibold">Andi Wijaya</p><p class="text-sm text-emerald-100">Admin Persediaan, PT Nusantara Pack</p>
+        </div>
+      </div>
+      <button id="prev" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 text-slate-800 shadow hover:bg-white" aria-label="Sebelumnya">&#8249;</button>
+      <button id="next" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 text-slate-800 shadow hover:bg-white" aria-label="Berikutnya">&#8250;</button>
+      <div id="dots" class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. FORM ================= -->
+<section id="kontak" class="py-20 bg-brand-900">
+  <div class="max-w-5xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-start">
+    <div class="text-white">
+      <h2 class="text-3xl font-extrabold">Hubungi Kami</h2>
+      <p class="mt-4 text-blue-100">Ingin konsultasi atau meminta demo sistem? Isi formulir dan tim kami akan menghubungi Anda.</p>
+      <ul class="mt-8 space-y-3 text-sm text-blue-100">
+        <li>Jl. Raya Gudang No. 10, Jakarta Selatan, DKI Jakarta</li>
+        <li>inventa@example.com</li>
+        <li>(021) 555-0123</li>
+      </ul>
+    </div>
+    <form id="contactForm" class="bg-white rounded-2xl p-6 md:p-8 shadow-xl space-y-4" novalidate>
+      <div>
+        <label for="nama" class="block text-sm font-semibold mb-1">Nama Lengkap</label>
+        <input id="nama" name="nama" type="text" required class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-500">
+        <p class="err hidden text-xs text-red-600 mt-1">Nama wajib diisi.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div>
+          <label for="email" class="block text-sm font-semibold mb-1">Email</label>
+          <input id="email" name="email" type="email" required class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-500">
+          <p class="err hidden text-xs text-red-600 mt-1">Masukkan email yang valid.</p>
+        </div>
+        <div>
+          <label for="perusahaan" class="block text-sm font-semibold mb-1">Perusahaan / Usaha</label>
+          <input id="perusahaan" name="perusahaan" type="text" class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-500">
+        </div>
+      </div>
+      <div>
+        <label for="layanan" class="block text-sm font-semibold mb-1">Kebutuhan</label>
+        <select id="layanan" name="layanan" required class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-500">
+          <option value="">-- Pilih kebutuhan --</option>
+          <option>Demo sistem</option><option>Pengelolaan stok</option><option>Distribusi barang</option><option>Lainnya</option>
+        </select>
+        <p class="err hidden text-xs text-red-600 mt-1">Pilih salah satu kebutuhan.</p>
+      </div>
+      <div>
+        <label for="pesan" class="block text-sm font-semibold mb-1">Pesan</label>
+        <textarea id="pesan" name="pesan" rows="3" required class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+        <p class="err hidden text-xs text-red-600 mt-1">Pesan wajib diisi.</p>
+      </div>
+      <button type="submit" class="w-full py-3 rounded-xl bg-accent text-white font-semibold hover:bg-orange-600 transition">Kirim Pesan</button>
+      <p id="formOk" class="hidden text-sm text-green-700 bg-green-50 border border-green-200 rounded-lg px-3 py-2">Terima kasih! Pesan Anda sudah tersimpan dan akan segera kami tindak lanjuti.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-slate-900 text-slate-400 text-sm">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-3">
+    <p>&copy; 2026 Inventa. UAS Desain UI/UX Pemrograman Web &ndash; STT Terpadu Nurul Fikri.</p>
+    <a href="login.html" class="text-white hover:underline">Login</a>
+  </div>
+</footer>
+
+<script>
+/* menu mobile */
+document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('mobileMenu').classList.toggle('hidden'));
+document.querySelectorAll('#mobileMenu a').forEach(a => a.addEventListener('click', () => document.getElementById('mobileMenu').classList.add('hidden')));
+
+/* carousel */
+(function () {
+  const track = document.getElementById('track'), slides = track.children.length, dots = document.getElementById('dots');
+  let i = 0, timer;
+  for (let n = 0; n < slides; n++) {
+    const b = document.createElement('button');
+    b.className = 'w-2.5 h-2.5 rounded-full bg-white/50'; b.setAttribute('aria-label', 'Slide ' + (n + 1));
+    b.onclick = () => { go(n); restart(); }; dots.appendChild(b);
+  }
+  function go(n) {
+    i = (n + slides) % slides;
+    track.style.transform = `translateX(-${i * 100}%)`;
+    [...dots.children].forEach((d, k) => { d.classList.toggle('bg-white', k === i); d.classList.toggle('bg-white/50', k !== i); });
+  }
+  function restart() { clearInterval(timer); timer = setInterval(() => go(i + 1), 5000); }
+  document.getElementById('prev').onclick = () => { go(i - 1); restart(); };
+  document.getElementById('next').onclick = () => { go(i + 1); restart(); };
+  go(0); restart();
+})();
+
+/* form kontak (validasi + simpan ke localStorage) */
+document.getElementById('contactForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target; let ok = true;
+  f.querySelectorAll('[required]').forEach(el => {
+    const bad = !el.checkValidity() || !el.value.trim();
+    el.classList.toggle('border-red-500', bad);
+    const err = el.parentElement.querySelector('.err'); if (err) err.classList.toggle('hidden', !bad);
+    if (bad) ok = false;
+  });
+  if (!ok) return;
+  const list = JSON.parse(localStorage.getItem('wms_pesan') || '[]');
+  list.push({ ...Object.fromEntries(new FormData(f)), waktu: new Date().toISOString() });
+  localStorage.setItem('wms_pesan', JSON.stringify(list));
+  f.reset(); document.getElementById('formOk').classList.remove('hidden');
+});
+</script>
+</body>
+</html>

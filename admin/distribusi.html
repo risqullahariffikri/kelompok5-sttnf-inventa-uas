@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Distribusi Barang | Inventa</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/css/adminlte.min.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="hold-transition sidebar-mini layout-fixed">
+<div class="wrapper">
+  <nav class="main-header navbar navbar-expand navbar-white navbar-light" id="topnav"></nav>
+  <aside class="main-sidebar sidebar-dark-primary elevation-4" id="sidebar"></aside>
+  <div class="content-wrapper">
+    <section class="content-header" id="pageHeader"></section>
+    <section class="content"><div class="container-fluid">
+      <div id="crud-root"></div>
+    </div></section>
+  </div>
+  <footer class="main-footer text-sm">
+    <strong>Sistem Informasi Manajemen Gudang dan Distribusi Barang</strong> &mdash; UAS Desain UI/UX Pemrograman Web
+    <div class="float-right d-none d-sm-inline-block"></div>
+  </footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.6.4/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/js/adminlte.min.js"></script>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/admin.js"></script>
+<script>
+Layout.render('distribusi', 'Distribusi Barang');
+
+/* Sembunyikan data berstatus 'Dihapus' khusus di halaman Distribusi Barang */
+const _origAll = DB.all.bind(DB);
+DB.all = function(name) {
+  const rows = _origAll(name);
+  return name === 'distribusi' ? rows.filter(r => r.status !== 'Dihapus') : rows;
+};
+
+Crud.init({
+  collection: 'distribusi', title: 'Distribusi Barang', singular: 'Distribusi',
+  searchKeys: ['no', 'tujuan', 'alamat', 'barangId', 'kurir', 'status'],
+  filter: { field: 'status', label: 'Status', options: ['Diproses', 'Dikirim', 'Diterima'] },
+  sort: (a, b) => b.tanggal.localeCompare(a.tanggal) || b.id - a.id,
+  fields: [
+    { name: 'no', label: 'No. Distribusi', required: true, auto: { prefix: 'DST-2026-', pad: 3 } },
+    { name: 'tanggal', label: 'Tanggal', type: 'date', required: true },
+    { name: 'tujuan', label: 'Tujuan / Penerima', required: true },
+    { name: 'alamat', label: 'Alamat Tujuan', type: 'textarea', required: true, list: false },
+    { name: 'barangId', label: 'Barang', type: 'select', required: true, options: { ref: 'barang', label: 'nama' } },
+    { name: 'jumlah', label: 'Jumlah', type: 'number', required: true, min: 1 },
+    { name: 'kurir', label: 'Kurir', required: true },
+    { name: 'status', label: 'Status', type: 'select', required: true, options: ['Diproses', 'Dikirim', 'Diterima'],
+      badge: { Diproses: 'warning', Dikirim: 'info', Diterima: 'success', Dihapus: 'danger' } }
+  ],
+  validate: rec => rec.jumlah < 1 ? 'Jumlah harus lebih dari 0.' : null,
+  afterDelete(rec) {
+    const allDist = _origAll('distribusi');
+    allDist.push({ ...rec, status: 'Dihapus', terhapus: true, dihapusPada: new Date().toISOString() });
+    DB.save('distribusi', allDist);
+  }
+});
+</script>
+</body>
+</html>

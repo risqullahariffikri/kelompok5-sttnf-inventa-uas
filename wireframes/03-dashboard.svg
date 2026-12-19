@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900"><rect width="1440" height="900" fill="#fff"/>
+<rect x="0" y="0" width="1440" height="56" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1400" y="34" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#6b7280" text-anchor="end">Admin  |  Keluar</text>
+<rect x="18" y="16" width="24" height="24" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1180" y="34" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#6b7280" text-anchor="end">Beranda  |  Lihat Website</text>
+<rect x="0" y="0" width="250" height="900" rx="0" fill="#1e293b" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="18" y="14" width="28" height="28" rx="14" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="58" y="34" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="start">Gudang Terpadu</text>
+<rect x="10" y="76" width="230" height="36" rx="8" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="22" y="85" width="16" height="16" rx="3" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="50" y="98" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#fff" text-anchor="start">Dashboard</text>
+<text x="20" y="132" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#94a3b8" text-anchor="start">MASTER DATA</text>
+<rect x="22" y="155" width="16" height="16" rx="3" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="50" y="168" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#cbd5e1" text-anchor="start">Data Barang</text>
+<rect x="22" y="197" width="16" height="16" rx="3" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="50" y="210" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#cbd5e1" text-anchor="start">Data Supplier</text>
+<text x="20" y="244" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#94a3b8" text-anchor="start">TRANSAKSI</text>
+<rect x="22" y="267" width="16" height="16" rx="3" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="50" y="280" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#cbd5e1" text-anchor="start">Barang Masuk</text>
+<rect x="22" y="309" width="16" height="16" rx="3" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="50" y="322" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#cbd5e1" text-anchor="start">Barang Keluar</text>
+<rect x="22" y="351" width="16" height="16" rx="3" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="50" y="364" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#cbd5e1" text-anchor="start">Distribusi Barang</text>
+<text x="20" y="398" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#94a3b8" text-anchor="start">LAPORAN</text>
+<rect x="22" y="421" width="16" height="16" rx="3" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="50" y="434" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#cbd5e1" text-anchor="start">Riwayat Distribusi</text>
+<text x="280" y="100" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2937" text-anchor="start">Dashboard</text>
+<text x="1400" y="100" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="end">Beranda / Dashboard</text>
+<text x="1400" y="876" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="end">Sistem Informasi Manajemen Gudang dan Distribusi Barang</text>
+<rect x="280" y="130" width="260" height="90" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="294" y="150" width="50" height="50" rx="8" fill="#dbeafe" stroke="#dbeafe" stroke-width="1.5"/>
+<text x="358" y="170" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#6b7280" text-anchor="start">Jenis Barang</text>
+<text x="358" y="202" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800" fill="#1f2937" text-anchor="start">10</text>
+<rect x="560" y="130" width="260" height="90" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="574" y="150" width="50" height="50" rx="8" fill="#dbeafe" stroke="#dbeafe" stroke-width="1.5"/>
+<text x="638" y="170" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#6b7280" text-anchor="start">Total Stok</text>
+<text x="638" y="202" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800" fill="#1f2937" text-anchor="start">1.615</text>
+<rect x="840" y="130" width="260" height="90" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="854" y="150" width="50" height="50" rx="8" fill="#dbeafe" stroke="#dbeafe" stroke-width="1.5"/>
+<text x="918" y="170" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#6b7280" text-anchor="start">Supplier</text>
+<text x="918" y="202" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800" fill="#1f2937" text-anchor="start">5</text>
+<rect x="1120" y="130" width="260" height="90" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="1134" y="150" width="50" height="50" rx="8" fill="#dbeafe" stroke="#dbeafe" stroke-width="1.5"/>
+<text x="1198" y="170" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#6b7280" text-anchor="start">Distribusi Aktif</text>
+<text x="1198" y="202" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800" fill="#1f2937" text-anchor="start">3</text>
+<rect x="280" y="240" width="700" height="310" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="298" y="270" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2937" text-anchor="start">Barang Masuk vs Barang Keluar (per bulan)</text>
+<rect x="330" y="330" width="32" height="190" rx="3" fill="#86efac" stroke="#22c55e" stroke-width="1.5"/>
+<rect x="368" y="380" width="32" height="140" rx="3" fill="#fca5a5" stroke="#ef4444" stroke-width="1.5"/>
+<rect x="435" y="348" width="32" height="172" rx="3" fill="#86efac" stroke="#22c55e" stroke-width="1.5"/>
+<rect x="473" y="405" width="32" height="115" rx="3" fill="#fca5a5" stroke="#ef4444" stroke-width="1.5"/>
+<rect x="540" y="366" width="32" height="154" rx="3" fill="#86efac" stroke="#22c55e" stroke-width="1.5"/>
+<rect x="578" y="380" width="32" height="140" rx="3" fill="#fca5a5" stroke="#ef4444" stroke-width="1.5"/>
+<rect x="645" y="330" width="32" height="190" rx="3" fill="#86efac" stroke="#22c55e" stroke-width="1.5"/>
+<rect x="683" y="405" width="32" height="115" rx="3" fill="#fca5a5" stroke="#ef4444" stroke-width="1.5"/>
+<rect x="750" y="348" width="32" height="172" rx="3" fill="#86efac" stroke="#22c55e" stroke-width="1.5"/>
+<rect x="788" y="380" width="32" height="140" rx="3" fill="#fca5a5" stroke="#ef4444" stroke-width="1.5"/>
+<rect x="855" y="366" width="32" height="154" rx="3" fill="#86efac" stroke="#22c55e" stroke-width="1.5"/>
+<rect x="893" y="405" width="32" height="115" rx="3" fill="#fca5a5" stroke="#ef4444" stroke-width="1.5"/>
+<rect x="1000" y="240" width="400" height="310" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1018" y="270" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2937" text-anchor="start">Status Distribusi</text>
+<rect x="1090" y="300" width="220" height="220" rx="110" fill="#fff" stroke="#17a2b8" stroke-width="28"/>
+<rect x="280" y="570" width="500" height="280" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="298" y="600" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2937" text-anchor="start">Stok Menipis</text>
+<rect x="298" y="616" width="464" height="38" rx="0" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="310" y="640.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937" text-anchor="start">Barang</text>
+<text x="588.4" y="640.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937" text-anchor="start">Stok</text>
+<text x="681.1999999999999" y="640.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937" text-anchor="start">Min.</text>
+<rect x="298" y="654" width="464" height="38" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="310" y="678.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Minyak Goreng 2 L</text>
+<text x="588.4" y="678.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">36</text>
+<text x="681.1999999999999" y="678.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">60</text>
+<rect x="298" y="692" width="464" height="38" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="310" y="716.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Lakban Bening</text>
+<text x="588.4" y="716.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">22</text>
+<text x="681.1999999999999" y="716.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">30</text>
+<rect x="298" y="730" width="464" height="38" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="310" y="754.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Tisu Gulung</text>
+<text x="588.4" y="754.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">18</text>
+<text x="681.1999999999999" y="754.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">20</text>
+<rect x="800" y="570" width="600" height="280" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="818" y="600" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2937" text-anchor="start">Distribusi Terbaru</text>
+<rect x="818" y="616" width="564" height="38" rx="0" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="830" y="640.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937" text-anchor="start">No.</text>
+<text x="942.8" y="640.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937" text-anchor="start">Tujuan</text>
+<text x="1112.0" y="640.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937" text-anchor="start">Barang</text>
+<text x="1281.2" y="640.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937" text-anchor="start">Status</text>
+<rect x="818" y="654" width="564" height="38" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="830" y="678.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">DST-006</text>
+<text x="942.8" y="678.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Gudang Cikarang</text>
+<text x="1112.0" y="678.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Kardus Box</text>
+<text x="1281.2" y="678.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Diproses</text>
+<rect x="818" y="692" width="564" height="38" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="830" y="716.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">DST-005</text>
+<text x="942.8" y="716.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Minimarket Anugerah</text>
+<text x="1112.0" y="716.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Air Mineral</text>
+<text x="1281.2" y="716.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Diproses</text>
+<rect x="818" y="730" width="564" height="38" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="830" y="754.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">DST-004</text>
+<text x="942.8" y="754.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Koperasi Warga</text>
+<text x="1112.0" y="754.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Beras 5 kg</text>
+<text x="1281.2" y="754.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Dikirim</text>
+<text x="280" y="120" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" fill="#b45309" text-anchor="start">Menu sidebar -&gt; Wireframe 04 s/d 07</text>
+<rect x="0" y="0" width="0" height="0" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="272" y="886" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#94a3b8" text-anchor="start">Wireframe 3 - Dashboard Statistik Gudang (Backend)</text>
+</svg>

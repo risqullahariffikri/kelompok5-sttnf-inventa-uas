@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900"><rect width="1440" height="900" fill="#fff"/>
+<rect x="0" y="0" width="1440" height="64" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="60" y="18" width="28" height="28" rx="6" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="98" y="38" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#2563eb" text-anchor="start">Gudang Terpadu</text>
+<text x="520" y="38" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#1f2937" text-anchor="start">Beranda</text>
+<text x="615" y="38" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#1f2937" text-anchor="start">Layanan</text>
+<text x="710" y="38" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#1f2937" text-anchor="start">Video</text>
+<text x="805" y="38" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#1f2937" text-anchor="start">Testimoni</text>
+<text x="900" y="38" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#1f2937" text-anchor="start">Kontak</text>
+<rect x="1220" y="14" width="150" height="36" rx="8" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1295.0" y="37.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">Masuk Admin</text>
+<rect x="0" y="64" width="1440" height="430" rx="0" fill="#eff6ff" stroke="#eff6ff" stroke-width="1.5"/>
+<rect x="60" y="120" width="170" height="26" rx="13" fill="#dbeafe" stroke="#dbeafe" stroke-width="1.5"/>
+<text x="145" y="138" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#1e40af" text-anchor="middle">Sistem Informasi Pergudangan</text>
+<text x="60" y="200" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="800" fill="#1f2937" text-anchor="start">Kelola gudang dan distribusi</text>
+<text x="60" y="248" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="800" fill="#2563eb" text-anchor="start">barang lebih rapi dan cepat</text>
+<text x="60" y="296" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#6b7280" text-anchor="start">Catat barang masuk dan keluar, pantau stok,</text>
+<text x="60" y="320" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#6b7280" text-anchor="start">kelola supplier, dan lacak distribusi.</text>
+<rect x="60" y="356" width="200" height="48" rx="8" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="160.0" y="385.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">Mulai Kelola Gudang</text>
+<rect x="276" y="356" width="160" height="48" rx="8" fill="#fff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="356.0" y="385.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle">Lihat Layanan</text>
+<rect x="760" y="110" width="600" height="360" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="760" y1="110" x2="1360" y2="470" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="760" y1="470" x2="1360" y2="110" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1060.0" y="295.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#6b7280" text-anchor="middle">Gambar ilustrasi gudang (hero)</text>
+<text x="60" y="556" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#1f2937" text-anchor="start">Layanan dan Fitur Unggulan</text>
+<rect x="60" y="590" width="410" height="170" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="84" y="612" width="48" height="48" rx="10" fill="#dbeafe" stroke="#dbeafe" stroke-width="1.5"/>
+<text x="84" y="700" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937" text-anchor="start">Manajemen Data Barang</text>
+<text x="84" y="724" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Deskripsi singkat layanan</text>
+<text x="84" y="742" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">untuk promosi (gambar + teks).</text>
+<rect x="505" y="590" width="410" height="170" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="529" y="612" width="48" height="48" rx="10" fill="#dbeafe" stroke="#dbeafe" stroke-width="1.5"/>
+<text x="529" y="700" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937" text-anchor="start">Distribusi Terpantau</text>
+<text x="529" y="724" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Deskripsi singkat layanan</text>
+<text x="529" y="742" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">untuk promosi (gambar + teks).</text>
+<rect x="950" y="590" width="410" height="170" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="974" y="612" width="48" height="48" rx="10" fill="#dbeafe" stroke="#dbeafe" stroke-width="1.5"/>
+<text x="974" y="700" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937" text-anchor="start">Dashboard Statistik</text>
+<text x="974" y="724" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Deskripsi singkat layanan</text>
+<text x="974" y="742" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">untuk promosi (gambar + teks).</text>
+<rect x="0" y="800" width="1440" height="100" rx="0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="60" y="845" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#6b7280" text-anchor="start">Video  |  Carousel testimoni  |  Form Hubungi Kami  |  Footer (di bawah, scroll)</text>
+<text x="60" y="880" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" fill="#b45309" text-anchor="start">Link: "Masuk Admin" -&gt; Wireframe 02 Login</text>
+<rect x="0" y="0" width="0" height="0" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="24" y="886" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#94a3b8" text-anchor="start">Wireframe 1 - Landing Page + Promosi Layanan</text>
+</svg>

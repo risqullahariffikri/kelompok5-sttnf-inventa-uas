@@ -1,0 +1,10 @@
+/* Penyesuaian kecil di atas AdminLTE */
+.content-header h1 { font-size: 1.6rem; font-weight: 600; }
+.modal-header.bg-primary .modal-title { color: #fff; }
+.table td, .table th { vertical-align: middle; }
+.table thead th { background: #f4f6f9; border-bottom: 1px solid #dee2e6; }
+.btn-xs { padding: .15rem .4rem; font-size: .8rem; }
+.was-validated .form-control:invalid ~ .invalid-feedback { display: block; }
+@media (max-width: 576px) {
+  .card-tools { flex-wrap: wrap; gap: .4rem; }
+}
